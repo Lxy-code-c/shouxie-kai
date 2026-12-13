@@ -3,14 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>状元笔记楷 · Zhuangyuan Note Kai</title>
-<meta name="description" content="复刻教辅红笔批注手写楷的 43509 字符中文字库，SIL OFL 1.1 开源。">
+<title>手写楷 · Shouxie Kai</title>
+<meta name="description" content="43,509 字符中文手写楷：圆润笔触、楷体标点、符号齐全，SIL OFL 1.1 开源。">
 <style>
-@font-face{
-  font-family:'ZY';
-  src:url('./zy.woff2') format('woff2');
-  font-weight:normal;font-display:swap;
-}
+@font-face{font-family:'ZY';src:url('./zy.woff2') format('woff2');font-weight:normal;font-display:swap;}
 :root{--red:#d60824;--ink:#17171a;--muted:#6b6b73;--line:#e8e5df;--bg:#f7f5f1;}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.7;}
@@ -18,6 +14,7 @@ body{background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang S
 header{padding:72px 0 40px;}
 .badge{display:inline-block;font-size:12px;letter-spacing:.16em;color:var(--red);border:1px solid rgba(214,8,36,.35);border-radius:99px;padding:5px 12px;margin-bottom:22px}
 h1{font-family:ZY;font-size:clamp(40px,7vw,76px);color:var(--red);line-height:1.15;letter-spacing:2px}
+.en{font-size:13px;letter-spacing:.24em;color:var(--muted);margin-top:10px;text-transform:uppercase}
 .sub{margin-top:14px;color:var(--muted);font-size:15px;max-width:640px}
 .sub b{color:var(--ink);font-weight:600}
 .actions{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
@@ -55,13 +52,14 @@ footer a{color:var(--red);text-decoration:none}
 <div class="wrap">
 <header>
   <span class="badge">SIL OFL 1.1 · 开源可商用</span>
-  <h1>状元笔记楷</h1>
-  <p class="sub">Zhuangyuan Note Kai — 为了复刻《状元语文笔记》教辅书的<b>红笔批注手写楷</b>而做的中文字库。</p>
-  <p class="sub">43509 个字符，CJK 基本区 20992 字全覆盖。轮廓层面真改过：磨圆、加粗、右倾、楷体标点、186 个符号统一。</p>
+  <h1>手写楷</h1>
+  <div class="en">Shouxie Kai · Version 3.300</div>
+  <p class="sub">一套在轮廓层面真改过的<b>中文手写楷</b>：中性笔质感，笔画圆润、略带自然倾斜，硬直角全部磨圆。</p>
+  <p class="sub">43,509 个字符，CJK 基本区 20,992 字全覆盖；标点为楷体原生形，111 类符号统一楷体化。</p>
   <div class="actions">
-    <a class="btn primary" href="https://github.com/Lxy-code-c/zhuangyuan-note-kai/releases/latest">下载完整包</a>
-    <a class="btn ghost" href="https://github.com/Lxy-code-c/zhuangyuan-note-kai/raw/master/状元笔记楷.ttf">直接下载字体</a>
-    <a class="btn ghost" href="https://github.com/Lxy-code-c/zhuangyuan-note-kai">GitHub 仓库</a>
+    <a class="btn primary" href="https://github.com/Lxy-code-c/shouxie-kai/releases/latest">下载完整包</a>
+    <a class="btn ghost" href="https://github.com/Lxy-code-c/shouxie-kai/raw/master/手写楷.ttf">直接下载字体</a>
+    <a class="btn ghost" href="https://github.com/Lxy-code-c/shouxie-kai">GitHub 仓库</a>
   </div>
 </header>
 
@@ -78,31 +76,31 @@ footer a{color:var(--red);text-decoration:none}
 
 <div class="grid">
   <div class="kv"><h4>字符数</h4><p class="num">43,509</p><p>CJK 基本区 20992 字全覆盖</p></div>
-  <div class="kv"><h4>字形数</h4><p class="num">47,326</p><p>Version 3.200</p></div>
-  <div class="kv"><h4>体积</h4><p class="num">56.8MB</p><p>网页版 woff2 仅 19MB</p></div>
+  <div class="kv"><h4>字形数</h4><p class="num">47,326</p><p>Version 3.300</p></div>
+  <div class="kv"><h4>体积</h4><p class="num">56.8MB</p><p>网页版 woff2 19MB</p></div>
   <div class="kv"><h4>授权</h4><p class="num">OFL 1.1</p><p>可商用、可再分发</p></div>
 </div>
 
 <h2>样张</h2>
 <div class="shots">
-  <figure><img src="./img/原图与成品对比.png" alt="原图与成品对比"><figcaption>上：原书扫图（出版社定制字库，不外放）　下：本字体渲染同款文字</figcaption></figure>
-  <figure><img src="./img/成品样张_教辅批注.png" alt="教辅批注样张"><figcaption>照原书版式排的「常用评析模式」红字段落</figcaption></figure>
-  <figure><img src="./img/作文批注样张.png" alt="作文批注样张"><figcaption>黑字作文 + 红字批注，实际排版场景</figcaption></figure>
+  <figure><img src="./img/批注样张.png" alt="批注样张"><figcaption>红笔批注段落，五号字排版</figcaption></figure>
+  <figure><img src="./img/作文批注样张.png" alt="作文批注样张"><figcaption>黑字正文 + 红字批注混排</figcaption></figure>
   <figure><img src="./img/符号总览.png" alt="符号总览"><figcaption>标点、圈码、数学、箭头、几何图形、勾叉</figcaption></figure>
+  <figure><img src="./img/多字号样张.png" alt="多字号样张"><figcaption>10.5pt / 12pt / 22pt 对照</figcaption></figure>
 </div>
 
 <h2>安装</h2>
 <ol>
-  <li><b>Windows</b>：右键 <code>状元笔记楷.ttf</code> → 安装 → 重启 Word / WPS → 字体列表搜「状元笔记楷」。</li>
+  <li><b>Windows</b>：右键 <code>手写楷.ttf</code> → 安装 → 重启 Word / WPS → 字体列表搜「手写楷」。</li>
   <li><b>macOS</b>：双击 ttf → 字体册 → 安装字体。</li>
   <li><b>排版参数</b>：五号 10.5pt（正文）/ 小五 9pt（批注），行距 1.4，批注色 <code>rgb(214,8,36)</code>，不要再点加粗。</li>
-  <li><b>网页 / 打印店</b>：用 <code>web/状元笔记楷.woff2</code>，免安装。</li>
+  <li><b>网页</b>：用 <code>web/手写楷.woff2</code> 配 @font-face，免安装。</li>
 </ol>
 
 <footer>
   基底 MaokenYingBiKaiShuJ（猫啃网，基于随峰体）+ 霞鹜文楷 LXGW WenKai，均为 SIL OFL 1.1 ·
-  <a href="https://github.com/Lxy-code-c/zhuangyuan-note-kai/blob/master/LICENSE.txt">许可证全文</a> ·
-  <a href="https://github.com/Lxy-code-c/zhuangyuan-note-kai/blob/master/审计台账.md">迭代记录</a>
+  <a href="https://github.com/Lxy-code-c/shouxie-kai/blob/master/LICENSE.txt">许可证全文</a> ·
+  <a href="https://github.com/Lxy-code-c/shouxie-kai">构建脚本</a>
 </footer>
 </div>
 <script>

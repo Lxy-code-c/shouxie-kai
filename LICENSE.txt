@@ -1,4 +1,4 @@
-状元笔记楷 3.1 (Zhuangyuan Note Kai)
+手写楷 3.3 (Shouxie Kai)
 Skeleton:
 Copyright (c) 2022 Maoken (猫啃网) - MaokenYingBiKaiShuJ, based on 随峰体 by 阿坤.
 SIL Open Font License 1.1.
@@ -8,7 +8,7 @@ Fallback glyphs (years, rare characters):
 Copyright 2024-2026 LXGW (https://github.com/lxgw/LxgwWenKaiGB-Lite)
 Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
 
-Derived as 'Zhuangyuan Note Kai / 状元笔记楷' under SIL OFL 1.1.
+Derived as 'Shouxie Kai / 手写楷' under SIL OFL 1.1.
 The Reserve Font Name of the original works is preserved for their respective
 authors; this derivative uses a different name and is not sold on its own.
 

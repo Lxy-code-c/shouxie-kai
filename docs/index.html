@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>状元笔记楷 · Zhuangyuan Note Kai</title>
+<meta name="description" content="复刻教辅红笔批注手写楷的 43509 字符中文字库，SIL OFL 1.1 开源。">
+<style>
+@font-face{
+  font-family:'ZY';
+  src:url('./zy.woff2') format('woff2');
+  font-weight:normal;font-display:swap;
+}
+:root{--red:#d60824;--ink:#17171a;--muted:#6b6b73;--line:#e8e5df;--bg:#f7f5f1;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.7;}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px 96px}
+header{padding:72px 0 40px;}
+.badge{display:inline-block;font-size:12px;letter-spacing:.16em;color:var(--red);border:1px solid rgba(214,8,36,.35);border-radius:99px;padding:5px 12px;margin-bottom:22px}
+h1{font-family:ZY;font-size:clamp(40px,7vw,76px);color:var(--red);line-height:1.15;letter-spacing:2px}
+.sub{margin-top:14px;color:var(--muted);font-size:15px;max-width:640px}
+.sub b{color:var(--ink);font-weight:600}
+.actions{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-size:14px;text-decoration:none;transition:.18s}
+.btn.primary{background:var(--red);color:#fff}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border:1px solid var(--line);color:var(--ink);background:#fff}
+.btn.ghost:hover{border-color:var(--red);color:var(--red)}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;margin-top:26px}
+.tag{font-size:12px;letter-spacing:.18em;color:var(--muted);margin-bottom:16px;text-transform:uppercase}
+.demo{font-family:ZY;color:var(--red);font-size:30px;line-height:1.85;min-height:120px}
+.demo-sub{font-family:ZY;color:var(--ink);font-size:20px;line-height:1.9;margin-top:18px;padding-top:18px;border-top:1px dashed var(--line)}
+.ctrl{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:20px;font-size:13px;color:var(--muted)}
+.ctrl input[type=range]{width:180px;accent-color:var(--red)}
+.ctrl input[type=color]{width:32px;height:28px;border:1px solid var(--line);border-radius:6px;background:#fff;padding:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:26px}
+.kv{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.kv h4{font-size:12px;letter-spacing:.1em;color:var(--muted);font-weight:500;margin-bottom:8px}
+.kv p{font-size:15px;line-height:1.6}
+.kv p.num{font-family:ZY;font-size:26px;color:var(--red)}
+.shots{display:grid;grid-template-columns:1fr;gap:16px;margin-top:26px}
+.shots figure{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.shots img{display:block;width:100%;height:auto}
+.shots figcaption{font-size:12.5px;color:var(--muted);padding:12px 16px;border-top:1px solid var(--line)}
+h2{font-size:20px;margin-top:56px;letter-spacing:.02em}
+ol{margin-top:16px;padding-left:20px;font-size:14.5px;color:#333}
+ol li{margin-bottom:10px}
+code{background:#fff;border:1px solid var(--line);border-radius:6px;padding:2px 6px;font-size:13px}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer a{color:var(--red);text-decoration:none}
+@media(min-width:760px){.shots{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="badge">SIL OFL 1.1 · 开源可商用</span>
+  <h1>状元笔记楷</h1>
+  <p class="sub">Zhuangyuan Note Kai — 为了复刻《状元语文笔记》教辅书的<b>红笔批注手写楷</b>而做的中文字库。</p>
+  <p class="sub">43509 个字符，CJK 基本区 20992 字全覆盖。轮廓层面真改过：磨圆、加粗、右倾、楷体标点、186 个符号统一。</p>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/Lxy-code-c/zhuangyuan-note-kai/releases/latest">下载完整包</a>
+    <a class="btn ghost" href="https://github.com/Lxy-code-c/zhuangyuan-note-kai/raw/master/状元笔记楷.ttf">直接下载字体</a>
+    <a class="btn ghost" href="https://github.com/Lxy-code-c/zhuangyuan-note-kai">GitHub 仓库</a>
+  </div>
+</header>
+
+<section class="card">
+  <div class="tag">Live Preview · 实时预览</div>
+  <div class="demo" id="demo">这句话运用打比方的说明方法，把……比作……，生动形象地写出了事物……的特点，使说明更形象、更有趣。</div>
+  <div class="demo-sub" id="demo2">那一刻，我忽然明白：长大，是学会替别人撑伞。</div>
+  <div class="ctrl">
+    <span>字号</span><input type="range" id="sz" min="18" max="64" value="30"><span id="szv">30</span>
+    <span>颜色</span><input type="color" id="cl" value="#d60824">
+    <span>；，。？！ ①②③ ★☆→← ✓✗</span>
+  </div>
+</section>
+
+<div class="grid">
+  <div class="kv"><h4>字符数</h4><p class="num">43,509</p><p>CJK 基本区 20992 字全覆盖</p></div>
+  <div class="kv"><h4>字形数</h4><p class="num">47,326</p><p>Version 3.200</p></div>
+  <div class="kv"><h4>体积</h4><p class="num">56.8MB</p><p>网页版 woff2 仅 19MB</p></div>
+  <div class="kv"><h4>授权</h4><p class="num">OFL 1.1</p><p>可商用、可再分发</p></div>
+</div>
+
+<h2>样张</h2>
+<div class="shots">
+  <figure><img src="./img/原图与成品对比.png" alt="原图与成品对比"><figcaption>上：原书扫图（出版社定制字库，不外放）　下：本字体渲染同款文字</figcaption></figure>
+  <figure><img src="./img/成品样张_教辅批注.png" alt="教辅批注样张"><figcaption>照原书版式排的「常用评析模式」红字段落</figcaption></figure>
+  <figure><img src="./img/作文批注样张.png" alt="作文批注样张"><figcaption>黑字作文 + 红字批注，实际排版场景</figcaption></figure>
+  <figure><img src="./img/符号总览.png" alt="符号总览"><figcaption>标点、圈码、数学、箭头、几何图形、勾叉</figcaption></figure>
+</div>
+
+<h2>安装</h2>
+<ol>
+  <li><b>Windows</b>：右键 <code>状元笔记楷.ttf</code> → 安装 → 重启 Word / WPS → 字体列表搜「状元笔记楷」。</li>
+  <li><b>macOS</b>：双击 ttf → 字体册 → 安装字体。</li>
+  <li><b>排版参数</b>：五号 10.5pt（正文）/ 小五 9pt（批注），行距 1.4，批注色 <code>rgb(214,8,36)</code>，不要再点加粗。</li>
+  <li><b>网页 / 打印店</b>：用 <code>web/状元笔记楷.woff2</code>，免安装。</li>
+</ol>
+
+<footer>
+  基底 MaokenYingBiKaiShuJ（猫啃网，基于随峰体）+ 霞鹜文楷 LXGW WenKai，均为 SIL OFL 1.1 ·
+  <a href="https://github.com/Lxy-code-c/zhuangyuan-note-kai/blob/master/LICENSE.txt">许可证全文</a> ·
+  <a href="https://github.com/Lxy-code-c/zhuangyuan-note-kai/blob/master/审计台账.md">迭代记录</a>
+</footer>
+</div>
+<script>
+const sz=document.getElementById('sz'),szv=document.getElementById('szv'),cl=document.getElementById('cl'),
+      demo=document.getElementById('demo'),demo2=document.getElementById('demo2');
+function up(){
+  demo.style.fontSize=sz.value+'px'; szv.textContent=sz.value;
+  demo.style.color=cl.value; demo2.style.fontSize=Math.round(sz.value*0.66)+'px';
+}
+sz.addEventListener('input',up); cl.addEventListener('input',up); up();
+</script>
+</body>
+</html>

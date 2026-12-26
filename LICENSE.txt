@@ -1,8 +1,8 @@
-手写楷 3.3 (Shouxie Kai)
+手写楷 3.5 (Shouxie Kai)
 Skeleton:
 Copyright (c) 2022 Maoken (猫啃网) - MaokenYingBiKaiShuJ, based on 随峰体 by 阿坤.
 SIL Open Font License 1.1.
-Modified 2026: scaled 1.05, outline-emboldened 7.5/1000 em, +3% vertical, 5% slant.
+Modified 2026: outline-emboldened 7.5/1000 em, outlines rounded, kept upright with no slant.
 
 Fallback glyphs (years, rare characters):
 Copyright 2024-2026 LXGW (https://github.com/lxgw/LxgwWenKaiGB-Lite)

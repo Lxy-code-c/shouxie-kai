@@ -1,6 +1,6 @@
 # Shouxie Kai · 手写楷
 
-A Chinese handwritten-style Kai typeface rebuilt at the outline level: ballpoint-pen texture, rounded strokes, natural slant, native Kai punctuation and complete symbol coverage.
+A neat, rounded Chinese Kai typeface rebuilt at the outline level: ballpoint-pen texture, rounded terminals and corners, kept upright with no slant, native Kai punctuation and complete symbol coverage.
 
 ![Annotation sample](样张/批注样张.png)
 
@@ -11,17 +11,17 @@ A Chinese handwritten-style Kai typeface rebuilt at the outline level: ballpoint
 | Skeleton | MaokenYingBiKaiShuJ (猫啃网 / 随峰体), SIL OFL 1.1 — pen handwriting, no brush-style heavy corners |
 | Rounding | Resample → Chaikin corner cutting (u=0.36) → Catmull-Rom rebuild → quadratic fitting |
 | Weight | pathops stroke union, +7.5/1000 em (true outline emboldening, not faux bold) |
-| Metrics | 1.05× scale, +3% vertical, 4° slant |
+| Metrics | Upright, no slant, no vertical stretch |
 | Punctuation | Comma, full stop, semicolon, enumeration comma, quotes, ellipsis, dash — native Kai forms |
 | Symbols | ①–⑳, ㈠–㈢, Roman numerals, math, arrows, geometric shapes, ✓✗, ™©®℡, °§¶†‡ — 186 symbols unified |
-| Coverage | **43,509 characters**, all 20,992 CJK Unified Ideographs; rare glyphs fall back to LXGW WenKai |
-| File | 56.8 MB · 47,326 glyphs · Version 3.300 · family `Shouxie Kai / 手写楷` |
+| Coverage | **43,508 characters**, common CJK ideographs covered; rare glyphs fall back to LXGW WenKai |
+| File | ~51 MB · 47,326 glyphs · Version 3.500 · family `Shouxie Kai / 手写楷` |
 
 ## Install
 
 - **Windows** — right-click `手写楷.ttf` → Install → restart Word / WPS → search "手写楷"
 - **macOS** — double-click → Font Book → Install Font
-- **Web** — use `web/手写楷.woff2` (19 MB) with `@font-face`
+- **Web** — use `web/手写楷.woff2` (15 MB) with `@font-face`
 
 ## Recommended typography
 
@@ -36,12 +36,11 @@ A Chinese handwritten-style Kai typeface rebuilt at the outline level: ballpoint
 ## Rebuild from source
 
 ```bash
-python3 scale_glyphs.py base.ttf mk_s105.ttf 1.05      # scale
-python3 round_smooth.py mk_s105.ttf mk_r.ttf 1          # round corners (bigger U = rounder)
-python3 build_hand.py   mk_r.ttf out.ttf 7.5 1.0 1.03 0.04   # bold + vertical + slant
-python3 finalize_v3.py                                  # fill 39,347 code points, metadata
-python3 fix_symbols.py                                  # swap 186 symbols to native Kai
-python3 rename_fix.py   out.ttf 手写楷.ttf               # naming + metric audit
+python3 build_hand.py    base.ttf bold.ttf 7.5 1.0 1.0 0.0   # bold, upright
+python3 round_smooth.py  bold.ttf rounded.ttf 1           # round outlines
+python3 finalize_A.py    rounded.ttf wenkai.ttf out.ttf    # fill codepoints + symbols
+python3 fill_symbols.py out.ttf                          # reuse sibling glyphs for missing marks
+python3 rename_A.py     out.ttf 手写楷.ttf               # naming + metric audit
 ```
 
 ## Engineering fixes included
@@ -52,8 +51,8 @@ python3 rename_fix.py   out.ttf 手写楷.ttf               # naming + metric au
 | Symbol advances too narrow, arrows overlapped | `adv = max(old, ink width + 110)` on replacement |
 | Format 4 cmap overflow on non-BMP code points | BMP-only format 4 + full format 12 |
 | Broken `vmtx` table blocked every subsetting tool | Removed `vmtx` / `vhea` |
-| 39,297 glyphs had `hmtx.lsb ≠ xMin` (horizontal drift in Word) | Recalculated `lsb = xMin` for all glyphs |
-| Outline smoothing ballooned the file to 65 MB | Samples 5→3, Cu2Qu error 0.6→1.9 → 56.8 MB |
+| `hmtx.lsb ≠ xMin` (horizontal drift in Word) | Recalculated `lsb = xMin` for all glyphs |
+| Donor lacks ✔✘ outlines | Reuse sibling ✓✗ glyphs in cmap, no new glyphs added |
 
 ## License
 

@@ -9,7 +9,7 @@ DST = sys.argv[2]
 FAM = "Shouxie Kai"
 FAMCN = "手写楷"
 PS = "ShouxieKai-Regular"
-VER = "3.300"
+VER = "3.500"
 
 f = TTFont(SRC)
 name = f["name"]
@@ -28,13 +28,16 @@ s(2, "常规", 3, 1, 0x0804)
 s(4, FAMCN, 3, 1, 0x0804)
 s(16, FAMCN + " Regular", 3, 1, 0x0804)
 s(17, "常规", 3, 1, 0x0804)
-s(0, "手写楷 Handwritten Kai 基于 MaokenYingBiKaiShuJ (SIL OFL 1.1) "
-       "与 LXGW WenKai (SIL OFL 1.1) 改造；轮廓磨圆、加粗、倾斜、符号重绘。"
+s(0, "手写楷 Shouxie Kai 基于 MaokenYingBiKaiShuJ (SIL OFL 1.1) "
+       "与 LXGW WenKai (SIL OFL 1.1) 改造；端正扶正、轮廓磨圆、加粗、符号重绘。"
        "Derived font, SIL Open Font License 1.1.")
 s(7, "猫啃网 Maoken / 随峰体 阿坤 / LXGW WenKai 落霞孤鹜", 3, 1, 0x409)
 s(7, "猫啃网 Maoken / 随峰体 阿坤 / 霞鹜文楷 落霞孤鹜", 3, 1, 0x0804)
 
-f["head"].fontRevision = 3.3
+for t in ("vmtx", "vhea"):
+    if t in f:
+        del f[t]
+f["head"].fontRevision = 3.5
 f["OS/2"].achVendID = "    "
 glyf, hmtx = f["glyf"], f["hmtx"]
 order = f.getGlyphOrder()

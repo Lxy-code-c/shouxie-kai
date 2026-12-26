@@ -2,8 +2,12 @@
 from PIL import Image, ImageDraw, ImageFont
 import os
 
-BASE = "/home/user/.doubao/agent_mode/workspace/.sessions/38457870620801026/agents/m_0cwGoMzaXdx"
-FONT = "output/A4_final.ttf"
+# 目录通过环境变量或命令行覆盖，默认就是脚本自己所在的仓库根：
+# 硬编码某台机器上的绝对路径既不可移植，也把本机目录结构写进了公开仓库。
+BASE = os.environ.get("SHOUXIE_BASE") or os.path.dirname(os.path.abspath(__file__))
+FONT = os.path.join(BASE, "output/A4_final.ttf")
+if not os.path.exists(FONT):
+    raise SystemExit("缺字体文件 %s：请先用 finalize_A.py 生成，或用 SHOUXIE_BASE 指向含有 output/A4_final.ttf 的目录" % FONT)
 RED = (214, 8, 36)
 BLACK = (30, 30, 30)
 GRAY = (140, 140, 140)
@@ -153,6 +157,6 @@ for ln in ["0123456789　ABCDEFGHIJKLMNOPQRSTUVWXYZ",
 footer(d, 2, 2)
 pages.append(img)
 
-out = "/home/user/Doubao/chats/38457870620801026/手写楷/手写楷_成品样张.pdf"
+out = os.path.join(BASE, "手写楷_成品样张.pdf")
 pages[0].save(out, save_all=True, append_images=pages[1:], resolution=150.0)
 print("saved", out, round(os.path.getsize(out) / 1024, 1), "KB")

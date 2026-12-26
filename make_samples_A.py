@@ -3,9 +3,11 @@
 import os
 from PIL import Image, ImageDraw, ImageFont
 
-BASE = "/home/user/Doubao/chats/38457870620801026/手写楷"
+# 默认就是脚本所在的仓库根；换机器时不必改代码
+BASE = os.environ.get("SHOUXIE_BASE") or os.path.dirname(os.path.abspath(__file__))
 F = os.path.join(BASE, "手写楷.ttf")
 OUT = os.path.join(BASE, "样张")
+os.makedirs(OUT, exist_ok=True)  # 新克隆的仓库里没有这个目录，别让脚本一跑就崩
 RED = (214, 8, 36); BLACK = (25, 25, 25); LG = (150, 150, 150)
 DEJA = "/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc"
 

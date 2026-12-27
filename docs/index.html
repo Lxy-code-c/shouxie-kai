@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>手写楷 · Shouxie Kai</title>
-<meta name="description" content="43,508 字符中文楷体：端正圆润、楷体标点、符号齐全，SIL OFL 1.1 开源。">
+<title>手写楷 · 毛笔楷 Shouxie Kai / Maobi Kai</title>
+<meta name="description" content="两款开源中文楷体：手写楷 v4 字幕行楷、毛笔楷 v1 标题大字，SIL OFL 1.1。">
 <style>
 @font-face{font-family:'ZY';src:url('./zy.woff2') format('woff2');font-weight:normal;font-display:swap;}
+@font-face{font-family:'MB';src:url('./mb.woff2') format('woff2');font-weight:normal;font-display:swap;}
 :root{--red:#d60824;--ink:#17171a;--muted:#6b6b73;--line:#e8e5df;--bg:#f7f5f1;}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.7;}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px 96px}
 header{padding:72px 0 40px;}
 .badge{display:inline-block;font-size:12px;letter-spacing:.16em;color:var(--red);border:1px solid rgba(214,8,36,.35);border-radius:99px;padding:5px 12px;margin-bottom:22px}
-h1{font-family:ZY;font-size:clamp(40px,7vw,76px);color:var(--red);line-height:1.15;letter-spacing:2px}
+h1{font-family:MB;font-size:clamp(44px,8vw,84px);color:var(--red);line-height:1.15;letter-spacing:6px}
 .en{font-size:13px;letter-spacing:.24em;color:var(--muted);margin-top:10px;text-transform:uppercase}
 .sub{margin-top:14px;color:var(--muted);font-size:15px;max-width:640px}
 .sub b{color:var(--ink);font-weight:600}
@@ -25,7 +26,8 @@ h1{font-family:ZY;font-size:clamp(40px,7vw,76px);color:var(--red);line-height:1.
 .btn.ghost:hover{border-color:var(--red);color:var(--red)}
 .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;margin-top:26px}
 .tag{font-size:12px;letter-spacing:.18em;color:var(--muted);margin-bottom:16px;text-transform:uppercase}
-.demo{font-family:ZY;color:var(--red);font-size:30px;line-height:1.85;min-height:120px}
+.demo{font-family:ZY;color:var(--ink);font-size:30px;line-height:1.85;min-height:120px}
+.demo.mb{font-family:MB;color:var(--red);font-size:52px;line-height:1.5;letter-spacing:4px}
 .demo-sub{font-family:ZY;color:var(--ink);font-size:20px;line-height:1.9;margin-top:18px;padding-top:18px;border-top:1px dashed var(--line)}
 .ctrl{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:20px;font-size:13px;color:var(--muted)}
 .ctrl input[type=range]{width:180px;accent-color:var(--red)}
@@ -52,53 +54,59 @@ footer a{color:var(--red);text-decoration:none}
 <div class="wrap">
 <header>
   <span class="badge">SIL OFL 1.1 · 开源可商用</span>
-  <h1>手写楷</h1>
-  <div class="en">Shouxie Kai · Version 3.500</div>
-  <p class="sub">一套端正、圆润的<b>中文楷体</b>：中性笔质感，端头和转角收圆，整字扶正不斜，硬直角全部磨圆。</p>
-  <p class="sub">43,508 个字符，常用 CJK 全覆盖；标点为楷体原生形，186 个符号统一楷体化。</p>
+  <h1>文天祥</h1>
+  <div class="en">Shouxie Kai · Maobi Kai · v4.000 / v1.000</div>
+  <p class="sub">一套<b>字幕行楷</b>（手写楷）+ 一套<b>标题毛笔楷</b>（毛笔楷）：按参考视频的旁白字幕与毛笔标题特征重做。</p>
+  <p class="sub">手写楷 43,508 字符 / 毛笔楷 43,495 字符，常用 CJK 全覆盖；标点符号统一楷体化。</p>
   <div class="actions">
     <a class="btn primary" href="https://github.com/Lxy-code-c/shouxie-kai/releases/latest">下载完整包</a>
-    <a class="btn ghost" href="https://github.com/Lxy-code-c/shouxie-kai/raw/master/手写楷.ttf">直接下载字体</a>
+    <a class="btn ghost" href="https://github.com/Lxy-code-c/shouxie-kai/raw/master/手写楷.ttf">下载手写楷</a>
+    <a class="btn ghost" href="https://github.com/Lxy-code-c/shouxie-kai/raw/master/毛笔楷.ttf">下载毛笔楷</a>
     <a class="btn ghost" href="https://github.com/Lxy-code-c/shouxie-kai">GitHub 仓库</a>
   </div>
 </header>
 
 <section class="card">
-  <div class="tag">Live Preview · 实时预览</div>
+  <div class="tag">毛笔楷 · 标题大字预览</div>
+  <div class="demo mb" id="mbDemo">人生自古谁无死，留取丹心照汗青</div>
+</section>
+
+<section class="card">
+  <div class="tag">手写楷 · 字幕 / 正文预览</div>
   <div class="demo" id="demo">这句话运用打比方的说明方法，把……比作……，生动形象地写出了事物……的特点，使说明更形象、更有趣。</div>
   <div class="demo-sub" id="demo2">那一刻，我忽然明白：长大，是学会替别人撑伞。</div>
   <div class="ctrl">
     <span>字号</span><input type="range" id="sz" min="18" max="64" value="30"><span id="szv">30</span>
-    <span>颜色</span><input type="color" id="cl" value="#d60824">
+    <span>颜色</span><input type="color" id="cl" value="#17171a">
     <span>；，。？！ ①②③ ★☆→← ✓✗</span>
   </div>
 </section>
 
 <div class="grid">
-  <div class="kv"><h4>字符数</h4><p class="num">43,508</p><p>常用 CJK 全覆盖</p></div>
-  <div class="kv"><h4>字形数</h4><p class="num">47,326</p><p>Version 3.500</p></div>
-  <div class="kv"><h4>体积</h4><p class="num">51MB</p><p>网页版 woff2 15MB</p></div>
+  <div class="kv"><h4>手写楷字符数</h4><p class="num">43,508</p><p>47,326 字形 · v4.000</p></div>
+  <div class="kv"><h4>毛笔楷字符数</h4><p class="num">43,495</p><p>47,265 字形 · v1.000</p></div>
+  <div class="kv"><h4>TTF 体积</h4><p class="num">30 MB</p><p>网页 woff2 各 9.7 MB</p></div>
   <div class="kv"><h4>授权</h4><p class="num">OFL 1.1</p><p>可商用、可再分发</p></div>
 </div>
 
-<h2>样张</h2>
+<h2>样张对照</h2>
 <div class="shots">
-  <figure><img src="./img/批注样张.png" alt="批注样张"><figcaption>红笔批注段落，五号字排版</figcaption></figure>
-  <figure><img src="./img/作文批注样张.png" alt="作文批注样张"><figcaption>黑字正文 + 红字批注混排</figcaption></figure>
-  <figure><img src="./img/符号总览.png" alt="符号总览"><figcaption>标点、圈码、数学、箭头、几何图形、勾叉</figcaption></figure>
-  <figure><img src="./img/多字号样张.png" alt="多字号样张"><figcaption>10.5pt / 12pt / 22pt 对照</figcaption></figure>
+  <figure><img src="./img/对照_视频字幕vs手写楷.png" alt="字幕对照"><figcaption>参考视频字幕帧 vs 手写楷 v4 实渲染</figcaption></figure>
+  <figure><img src="./img/对照_视频标题vs毛笔楷.png" alt="标题对照"><figcaption>参考视频标题帧 vs 毛笔楷 v1 实渲染</figcaption></figure>
+  <figure><img src="./img/手写楷_白底样张.png" alt="手写楷白底"><figcaption>手写楷白底多句正文样张</figcaption></figure>
+  <figure><img src="./img/毛笔楷_白底样张.png" alt="毛笔楷白底"><figcaption>毛笔楷白底大字样张</figcaption></figure>
 </div>
 
 <h2>安装</h2>
 <ol>
-  <li><b>Windows</b>：右键 <code>手写楷.ttf</code> → 安装 → 重启 Word / WPS → 字体列表搜「手写楷」。</li>
+  <li><b>Windows</b>：右键 <code>手写楷.ttf</code> / <code>毛笔楷.ttf</code> → 安装 → 重启 Word / WPS → 字体列表搜「手写楷」「毛笔楷」。</li>
   <li><b>macOS</b>：双击 ttf → 字体册 → 安装字体。</li>
-  <li><b>排版参数</b>：五号 10.5pt（正文）/ 小五 9pt（批注），行距 1.4，批注色 <code>rgb(214,8,36)</code>，不要再点加粗。</li>
-  <li><b>网页</b>：用 <code>web/手写楷.woff2</code> 配 @font-face，免安装。</li>
+  <li><b>排版参数</b>：手写楷五号 10.5pt（正文）/ 小五 9pt（批注），行距 1.4，批注色 <code>rgb(214,8,36)</code>，不要再点加粗；毛笔楷仅用于标题大字。</li>
+  <li><b>网页</b>：用 <code>web/手写楷.woff2</code> / <code>web/毛笔楷.woff2</code> 配 @font-face，免安装。</li>
 </ol>
 
 <footer>
-  基底 MaokenYingBiKaiShuJ（猫啃网，基于随峰体）+ 霞鹜文楷 LXGW WenKai，均为 SIL OFL 1.1 ·
+  基底 MaokenYingBiKaiShuJ / MaShanZheng / XuandongKaishu / LXGW WenKai，均为 SIL OFL 1.1 ·
   <a href="https://github.com/Lxy-code-c/shouxie-kai/blob/master/LICENSE.txt">许可证全文</a> ·
   <a href="https://github.com/Lxy-code-c/shouxie-kai">构建脚本</a>
 </footer>

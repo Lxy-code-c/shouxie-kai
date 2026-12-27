@@ -1,28 +1,35 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8"><title>手写楷 3.5 · 预览</title>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>手写楷 · 毛笔楷 预览</title>
 <style>
 @font-face{font-family:ZY;src:url('./手写楷.ttf') format('truetype');font-weight:normal;font-style:normal;}
-body{margin:0;background:#f5f4f1;font-family:ZY;color:#1e1e1e;}
+@font-face{font-family:MB;src:url('./毛笔楷.ttf') format('truetype');font-weight:normal;font-style:normal;}
+body{margin:0;background:#f5f4f1;color:#1e1e1e;}
 .wrap{max-width:1000px;margin:0 auto;padding:36px 28px 80px;}
-h1{font-size:42px;color:#d60824;margin:0 0 6px;}
+h1{font-family:MB;font-size:48px;color:#d60824;margin:0 0 6px;letter-spacing:6px;}
 h2{font-size:22px;color:#666;font-weight:normal;margin:0 0 26px;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei";}
 .card{background:#fff;border-radius:14px;padding:26px 28px;box-shadow:0 6px 24px rgba(0,0,0,.06);margin-bottom:22px;}
 .tag{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei";font-size:13px;letter-spacing:2px;color:#999;margin-bottom:14px;}
 .ctrl{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei";display:flex;gap:16px;flex-wrap:wrap;align-items:center;font-size:14px;color:#555;}
 .ctrl input[type=range]{width:190px;}
-#demo{line-height:1.75;margin-top:18px;transition:font-size .1s;}
+#demo{font-family:ZY;line-height:1.75;margin-top:18px;transition:font-size .1s;}
 .note{color:#d60824;line-height:1.9;margin-top:14px;}
-.sym{line-height:2.1;}
+.sym{font-family:ZY;line-height:2.1;}
 .legend{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei";font-size:12px;color:#aaa;margin-top:10px;}
+.mbdemo{font-family:MB;font-size:52px;color:#d60824;line-height:1.5;letter-spacing:4px;}
 </style></head><body><div class="wrap">
-<h1>常用评析模式</h1>
-<h2>手写楷 3.5 · 端正圆润版 · 本页使用本机字体文件实时渲染</h2>
+<h1>文天祥</h1>
+<h2>手写楷 v4 · 字幕行楷 / 毛笔楷 v1 · 标题毛笔楷 · 本页使用本机字体文件实时渲染</h2>
 
 <div class="card">
-  <div class="tag">控制台</div>
+  <div class="tag">毛笔楷 · 标题大字</div>
+  <div class="mbdemo">人生自古谁无死，留取丹心照汗青</div>
+</div>
+
+<div class="card">
+  <div class="tag">手写楷 · 控制台</div>
   <div class="ctrl"><span>字号</span><input type="range" id="sz" min="14" max="56" value="30">
   <span id="szv">30 px</span>
-  <span>颜色</span><input type="color" id="cl" value="#d60824">
+  <span>颜色</span><input type="color" id="cl" value="#1e1e1e">
   </div>
   <div id="demo" class="note">这句话运用打比方的说明方法，把……比作……，生动形象地写出了事物……的特点，使说明更形象、更有趣。答题模板：①点明手法 ②结合内容 ③说明效果</div>
   <div class="legend">批注色 RGB(214,8,36)</div>
@@ -30,7 +37,7 @@ h2{font-size:22px;color:#666;font-weight:normal;margin:0 0 26px;font-family:syst
 
 <div class="card">
   <div class="tag">正文 + 批注混排</div>
-  <div id="demo2" style="font-size:22px;line-height:1.9;color:#1e1e1e">
+  <div style="font-family:ZY;font-size:22px;line-height:1.9;color:#1e1e1e">
     那一刻，我忽然明白：长大，是学会替别人撑伞。
     <div class="note" style="font-size:19px">批注：结尾由事及理，点题自然，满分句。</div>
   </div>
@@ -48,9 +55,9 @@ h2{font-size:22px;color:#666;font-weight:normal;margin:0 0 26px;font-family:syst
 
 <div class="card">
   <div class="tag">同句多字号</div>
-  <div style="font-size:15px;line-height:1.9;color:#1e1e1e">五号 10.5pt：这句批注主要写了打比方的说明方法，考点清晰。</div>
-  <div style="font-size:19px;line-height:1.9;color:#1e1e1e">小四 12pt：这句批注主要写了打比方的说明方法，考点清晰。</div>
-  <div style="font-size:26px;line-height:1.9;color:#d60824">小标题：佳句盘点 · 常用评析模式</div>
+  <div style="font-family:ZY;font-size:15px;line-height:1.9;color:#1e1e1e">五号 10.5pt：这句批注主要写了打比方的说明方法，考点清晰。</div>
+  <div style="font-family:ZY;font-size:19px;line-height:1.9;color:#1e1e1e">小四 12pt：这句批注主要写了打比方的说明方法，考点清晰。</div>
+  <div style="font-family:MB;font-size:26px;line-height:1.9;color:#d60824">小标题：佳句盘点 · 常用评析模式</div>
 </div>
 </div>
 <script>

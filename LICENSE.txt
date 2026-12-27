@@ -1,16 +1,20 @@
-手写楷 3.5 (Shouxie Kai)
-Skeleton:
+手写楷 v4.000 (Shouxie Kai) / 毛笔楷 v1.000 (Maobi Kai)
+
+手写楷 v4.000 骨架基底：
 Copyright (c) 2022 Maoken (猫啃网) - MaokenYingBiKaiShuJ, based on 随峰体 by 阿坤.
-SIL Open Font License 1.1.
-Modified 2026: outline-emboldened 7.5/1000 em, outlines rounded, kept upright with no slant.
+Modified 2026: outline-emboldened 7.5/1000 em, right-slanted 0.06, no full-outline Chaikin rounding.
 
-Fallback glyphs (years, rare characters):
-Copyright 2024-2026 LXGW (https://github.com/lxgw/LxgwWenKaiGB-Lite)
-Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
+毛笔楷 v1.000 骨架基底：
+Copyright 2018 The MaShanZheng Project Authors (https://github.com/googlefonts/mashanzheng), SIL OFL 1.1.
+Modified 2026: light outline-emboldening 4.0/1000 em, kept upright, brush fly-white retained.
 
-Derived as 'Shouxie Kai / 手写楷' under SIL OFL 1.1.
+Fallback / 补字源（两款共用）:
+Copyright 2021-2026 LXGW (https://github.com/lxgw/LxgwWenKai), SIL OFL 1.1.
+Copyright XuandongKaishu / 玄冬楷书, SIL Open Font License 1.1.
+
+Derived as 'Shouxie Kai / 手写楷' and 'Maobi Kai / 毛笔楷' under SIL OFL 1.1.
 The Reserve Font Name of the original works is preserved for their respective
-authors; this derivative uses a different name and is not sold on its own.
+authors; these derivatives use different names and are not sold on their own.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -30,16 +34,16 @@ with others.
 
 The OFL allows the licensed fonts to be used, studied, modified and
 redistributed freely as long as they are not sold by themselves. The
-fonts, including any derivative works, can be bundled, embedded, 
+fonts, including any derivative works, can be bundled, embedded,
 redistributed and/or sold with any software provided that any reserved
 names are not used by derivative works. The fonts and derivatives,
 however, cannot be released under any other type of license. The
-requirement for fonts to remain under this license does not apply
-to any document created using the fonts or their derivatives.
+requirement for fonts to remain under this license does not apply to
+any document created using the fonts or their derivatives.
 
 DEFINITIONS
 "Font Software" refers to the set of files released by the Copyright
-Holder(s) under this license and clearly marked as such. This may
+Holder(s) under this license and clearly marked as such. This may also
 include source files, build scripts and documentation.
 
 "Reserved Font Name" refers to any names specified as such after the
@@ -85,7 +89,7 @@ permission.
 
 5) The Font Software, modified or unmodified, in part or in whole,
 must be distributed entirely under this license, and must not be
-distributed under any other license. The requirement for fonts to
+released under any other license. The requirement for fonts to
 remain under this license does not apply to any document created
 using the Font Software.
 

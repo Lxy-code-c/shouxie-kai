@@ -2,12 +2,12 @@
 
 按参考视频（历史解说旁白字幕 + 右上角毛笔标题）的书法特征重做的两款中文楷体字库：
 
-- **手写楷（Shouxie Kai）v4.000** —— 字幕 / 正文用的行楷：中等笔重、整字右倾约 6°、撇捺出锋尖方、保留行楷牵丝，不做整圈磨圆。
+- **手写楷（Shouxie Kai）v4.100** —— 字幕 / 正文用的行楷：整字右倾约 6°、撇捺出锋尖方、保留行楷牵丝，不做整圈磨圆。**v4.100 把笔重补齐到视频字幕的实际观感（墨量 18.9% → 23.5%），字面再放大 3%**，小字仍清晰。
 - **毛笔楷（Maobi Kai）v1.000** —— 标题 / 封面用的粗重毛笔楷：横斜竖厚、撇捺粗壮开张、保留刷帚飞白与末端毛糙，棱角方整，雄强扶正。
 
 **English** → [README_EN.md](README_EN.md)　|　**在线预览** → <https://lxy-code-c.github.io/shouxie-kai/>
 
-![手写楷样张](样张/手写楷_v4_样张.png)
+![手写楷样张](样张/手写楷_v41_样张.png)
 ![毛笔楷样张](样张/毛笔楷_v1_样张.png)
 
 ## 两款字库概览
@@ -20,8 +20,8 @@
 | 字符数 | **43,508** | **43,495** |
 | 字形数 | 47,326 | 47,265 |
 | TTF 体积 | 约 30 MB | 约 30 MB |
-| 网页 woff2 | `web/手写楷.woff2`（9.7 MB） | `web/毛笔楷.woff2`（9.7 MB） |
-| 版本 | Version 4.000 | Version 1.000 |
+| 网页 woff2 | `web/手写楷.woff2`（12.0 MB） | `web/毛笔楷.woff2`（9.7 MB） |
+| 版本 | Version 4.100 | Version 1.000 |
 | 内部名 | `Shouxie Kai / ShouxieKai-Regular` | `Maobi Kai / MaobiKai-Regular` |
 
 ## 手写楷 v4 特征（对照参考字幕）
@@ -80,6 +80,8 @@ python3 构建脚本_v4/build_hand.py   猫啃.ttf 加粗.ttf 7.5 1.03 0.98 0.06
 python3 构建脚本_v4/finalize_A.py   加粗.ttf 文楷.ttf 成品.ttf
 python3 构建脚本_v4/fill_symbols.py 成品.ttf
 python3 构建脚本_v4/rename_v4.py    成品.ttf 手写楷.ttf 手写楷 Shouxie Kai ShouxieKai-Regular 4.000 ...
+# v4.100 笔重修正：在成品上再叠一层描边并集（d=5）并放大字面 3%
+python3 构建脚本_v4/rebuild_weight.py 手写楷_v400.ttf 手写楷.ttf 5 1.03
 
 # 毛笔楷：马善政骨架轻描边 → 玄冬/文楷补位 → 符号 → 命名体检
 python3 构建脚本_v4/build_hand.py   马善政.ttf 加粗.ttf 4.0 1.0 1.0 0.0

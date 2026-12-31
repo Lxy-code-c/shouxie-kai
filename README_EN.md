@@ -2,12 +2,12 @@
 
 Two Chinese Kai typefaces rebuilt from the calligraphic features of a reference video (narration subtitles + brush title):
 
-- **Shouxie Kai 手写楷 v4.000** — a running-script Kai for subtitles / body text: medium weight, ~6° right slant, sharp flared strokes, occasional cursive links; outlines are **not** rounded wholesale.
+- **Shouxie Kai 手写楷 v4.100** — a running-script Kai for subtitles / body text: ~6° right slant, sharp flared strokes, occasional cursive links; outlines are **not** rounded wholesale. **v4.100 raises the stroke weight to match the reference subtitles (ink coverage 18.9% → 23.5%) and scales the face up by 3%**, still crisp at small sizes.
 - **Maobi Kai 毛笔楷 v1.000** — a heavy brush Kai for covers / headlines: slanted horizontals, thick uprights, broad opening sweeps, kept dry-brush texture and rough ends, squared and upright.
 
 **中文** → [README.md](README.md)　|　**Live preview** → <https://lxy-code-c.github.io/shouxie-kai/>
 
-![Shouxie sample](样张/手写楷_v4_样张.png)
+![Shouxie sample](样张/手写楷_v41_样张.png)
 ![Maobi sample](样张/毛笔楷_v1_样张.png)
 
 ## Overview
@@ -20,8 +20,8 @@ Two Chinese Kai typefaces rebuilt from the calligraphic features of a reference 
 | Characters | **43,508** | **43,495** |
 | Glyphs | 47,326 | 47,265 |
 | TTF size | ~30 MB | ~30 MB |
-| Web woff2 | `web/手写楷.woff2` (9.7 MB) | `web/毛笔楷.woff2` (9.7 MB) |
-| Version | 4.000 | 1.000 |
+| Web woff2 | `web/手写楷.woff2` (12.0 MB) | `web/毛笔楷.woff2` (9.7 MB) |
+| Version | 4.100 | 1.000 |
 | Internal name | `Shouxie Kai / ShouxieKai-Regular` | `Maobi Kai / MaobiKai-Regular` |
 
 ## Shouxie Kai v4 features
